@@ -1,0 +1,16 @@
+plugins { id 'com.android.application' }
+android {
+    namespace 'ua.uzh.taplab'
+    compileSdk 35
+    defaultConfig {
+        applicationId 'ua.uzh.taplab'
+        minSdk 33
+        targetSdk 34
+        versionCode 9
+        versionName '0.7.0'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}

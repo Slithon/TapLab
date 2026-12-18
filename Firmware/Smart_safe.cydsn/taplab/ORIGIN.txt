@@ -1,0 +1,13 @@
+https://github.com/bbfodor/aes-gcm-c/blob/main/src/aes_gcm.c
+Upstream git blob SHA 30d2245953bdd6fdad3755b546bc8496328dfd77
+LGPL 2.1 with static linking exception, see LICENSE and code header.
+TapLab changes 2026-12-17: require 16-byte decryption tag, compare all bytes,
+annotate unused inverse block routine for GCC. No side-channel certification.
+
+D6 X25519: Daniel Beer, public domain.
+https://github.com/ncme/c25519
+Included c25519 and f25519 subset, without morph, y-recovery and unused tail.
+D6 SHA-256: Brad Conte, public domain.
+https://github.com/B-Con/crypto-algorithms
+Prefixed byte/word types, unsigned shifts and shared SHA/AES scratch space.
+C25519 ladder uses non-reentrant scratch in tl_work to reduce stack usage.
